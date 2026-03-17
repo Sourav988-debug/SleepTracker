@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Sleep Tracker</string>
+    <string name="sleep_stage_label">Status: %1$s</string>
+    <string name="avg_sleep_label">Avg. Sleep: %1$s</string>
+    <string name="start_btn">Start</string>
+    <string name="stop_btn">Stop</string>
+    <string name="reset_btn">Reset Session</string>
+    <string name="goal_btn">Set Goal</string>
+    <string name="no_stage">Waiting</string>
+    <string name="light_sleep">Light Sleep</string>
+    <string name="deep_sleep">Deep Sleep</string>
+    <string name="rem_sleep">REM Sleep</string>
+    <string name="goal_set_msg">Goal set: %1$d h %2$d m</string>
+    <string name="record_saved">Sleep record saved!</string>
+    <string name="goal_more_msg">You slept %.1f h more than your goal!</string>
+    <string name="goal_less_msg">You slept %.1f h less than your goal</string>
+    <string name="invalid_goal">Please enter a valid bedtime/goal</string>
+    <string name="sleep_monitor">Sleep Monitor</string>
+    <string name="daily_sleep_goal">Daily Sleep Goal</string>
+    <string name="not_set">Not set</string>
+    <string name="insights">Insights</string>
+    <string name="records_count">Records: %1$d</string>
+    <string name="goal_value_template">%1$d h %2$d m</string>
+    <string name="last_session_label">Last Session: %1$s</string>
+    <string name="clear_history">Clear History</string>
+    <string name="history_cleared">History Cleared</string>
+
+    <string name="quality_score_label">Quality Score</string>
+    <string name="quality_value">%1$d%%</string>
+    <string name="streak_label">Streak</string>
+    <string name="streak_value">%1$d days</string>
+    <string name="best_night_label">Personal Best</string>
+    <string name="no_best">--h --m</string>
+    <string name="sleep_tip_title">Sleep Tip</string>
+    <string name="tip_consistency">Try to go to bed at the same time every day to improve your circadian rhythm.</string>
+    <string name="tip_caffeine">Avoid caffeine at least 6 hours before your target bedtime.</string>
+    <string name="tip_screen">Put away screens 30 minutes before bed to boost melatonin.</string>
+    <string name="tip_cool">Keep your bedroom cool (around 18°C) for better deep sleep.</string>
+    <string name="tip_exercise">Regular physical activity can help you fall asleep faster and enjoy deeper sleep.</string>
+
+    <string name="mood_prompt">How do you feel?</string>
+    <string name="mood_refreshed">Refreshed 😊</string>
+    <string name="mood_neutral">Okay 😐</string>
+    <string name="mood_tired">Tired 😴</string>
+    <string name="last_mood_label">Last Mood: %1$s</string>
+    <string name="breakdown_label">Sleep Stages Breakdown</string>
+    <string name="light_short">Light: %1$s</string>
+    <string name="deep_short">Deep: %1$s</string>
+    <string name="rem_short">REM: %1$s</string>
+    <string name="nap_btn">20m Nap</string>
+
+    <string name="debt_label">Sleep Debt</string>
+    <string name="debt_value">%1$.1fh</string>
+    <string name="debt_good">No debt! 🎉</string>
+    <string name="bedtime_label">Target Bedtime</string>
+    <string name="bedtime_set">Bedtime: %1$s</string>
+    <string name="set_bedtime_btn">Set Bedtime</string>
+    <string name="export_btn">Share Report</string>
+
+    <string name="tag_prompt">What affected your sleep?</string>
+    <string name="tag_caffeine">Caffeine ☕</string>
+    <string name="tag_exercise">Exercise 🏃</string>
+    <string name="tag_stress">Stress 😰</string>
+    <string name="tag_screens">Late Screens 📱</string>
+
+    <string name="best_duration_label">Longest Sleep: %1$s</string>
+    <string name="bedtime_suggestion">Optimal wake up: %1$s or %2$s</string>
+    <string name="insight_positive">Great job! You reached your goal.</string>
+    <string name="insight_negative">Try to sleep earlier tonight to catch up.</string>
+</resources>
